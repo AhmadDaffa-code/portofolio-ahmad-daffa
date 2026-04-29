@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Ahmad Daffa' Dhaifullah</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        html { scroll-behavior: smooth; }
+        .dark-hero {
+            background: radial-gradient(circle at top right, #1e293b, #0f172a, #020617);
+            background-size: 200% 200%;
+        }
+        .glow-text {
+            text-shadow: 0 0 20px rgba(37, 99, 235, 0.5);
+        }
+        /* Efek tap untuk mobile pada kartu proyek */
+        .project-card:active {
+            transform: scale(0.98);
+        }
+    </style>
+</head>
+<body class="bg-[#020617] text-slate-300 font-sans">
+
+    <header class="fixed w-full top-0 bg-[#020617]/80 backdrop-blur-lg border-b border-white/5 z-50">
+        <nav class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-xl font-black tracking-tighter text-blue-500">AD.</div>
+            <ul class="hidden md:flex gap-8 text-xs font-bold uppercase tracking-[0.2em]">
+                <li><a href="#hero" class="hover:text-blue-400 transition">Beranda</a></li>
+                <li><a href="#tentang" class="hover:text-blue-400 transition">Tentang</a></li>
+                <li><a href="#proyek" class="hover:text-blue-400 transition">Proyek</a></li>
+                <li><a href="#kontak" class="hover:text-blue-400 transition">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero" class="dark-hero min-h-screen flex items-center justify-center pt-20 px-6">
+        <div class="max-w-4xl text-center">
+            <span class="inline-block px-4 py-1.5 mb-6 text-xs font-black tracking-[0.3em] text-blue-400 uppercase bg-blue-500/10 border border-blue-500/20 rounded-full">
+                Available For Work
+            </span>
+            <h1 class="text-5xl md:text-7xl font-black mb-6 leading-tight text-white glow-text">
+                Halo, Saya <span class="text-blue-500">Ahmad Daffa'</span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-400 mb-10 max-w-2xl mx-auto leading-relaxed">
+                Menyederhanakan kompleksitas melalui <span class="text-white">Desain Grafis</span> dan <span class="text-white">Front-End Development</span>.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-5 justify-center">
+                <a href="#proyek" class="bg-blue-600 text-white px-10 py-4 rounded-xl font-bold hover:bg-blue-500 transition shadow-lg shadow-blue-500/20">
+                    Lihat Proyek
+                </a>
+                <a href="#kontak" class="bg-transparent border border-white/10 text-white px-10 py-4 rounded-xl font-bold hover:bg-white/5 transition">
+                    Hubungi Saya
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="tentang" class="py-32 bg-[#020617] px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-20 items-center">
+                <div class="relative group">
+                    <div class="absolute -inset-1 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl blur opacity-25 group-hover:opacity-60 transition duration-500"></div>
+                    <div class="relative bg-slate-900 aspect-[4/5] rounded-2xl overflow-hidden border border-white/10 shadow-2xl">
+                        <img src="image/profil.png" alt="Ahmad Daffa' Dhaifullah" class="w-full h-full object-cover opacity-80 hover:opacity-100 transition duration-500">
+                    </div>
+                </div>
+                <div class="space-y-8">
+                    <div>
+                        <h2 class="text-4xl font-black text-white mb-2">Tentang Saya</h2>
+                        <span class="text-blue-500 font-bold tracking-widest uppercase text-xs">Creative Programmer & Designer</span>
+                    </div>
+                    <div class="space-y-4 text-slate-400 leading-relaxed text-lg">
+                        <p>
+                            Saya adalah lulusan <span class="text-white font-semibold">SMKN 2 Kota Bekasi</span> (2023-2026) yang fokus pada integrasi antara fungsionalitas kode dan keindahan visual.
+                        </p>
+                        <p>
+                            Dengan latar belakang pendidikan di Rekayasa Perangkat Lunak, saya memiliki ketertarikan kuat dalam membangun antarmuka pengguna yang responsif serta aset grafis yang modern untuk kebutuhan branding digital.
+                        </p>
+                    </div>
+                    <div class="pt-4">
+                        <a href="https://drive.google.com/uc?export=download&id=1JfcU3TGTazDSZ3TUln0-EvEVCRxwvh1T" 
+                           target="_blank" 
+                           class="inline-flex items-center gap-3 bg-white text-black px-8 py-4 rounded-2xl font-black uppercase text-xs tracking-widest hover:bg-blue-600 hover:text-white transition shadow-xl shadow-white/5">
+                             <i class="fas fa-file-download text-lg"></i> Unduh CV Lengkap
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="proyek" class="py-32 px-6 bg-[#030712]">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-black text-white mb-16">Karya Pilihan</h2>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="project-card group bg-white/5 border border-white/5 rounded-3xl overflow-hidden transform transition-all duration-500 hover:-translate-y-2 hover:bg-white/[0.08] hover:border-blue-500/30 hover:shadow-2xl hover:shadow-blue-500/10 cursor-pointer">
+                    <div class="h-60 overflow-hidden bg-slate-800">
+                        <img src="image/login.PNG" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-bold text-xl text-white mb-2 group-hover:text-blue-400 transition">Sistem Login</h3>
+                        <span class="text-[10px] font-black uppercase tracking-widest text-blue-500">Interface Design</span>
+                    </div>
+                </div>
+                <div class="project-card group bg-white/5 border border-white/5 rounded-3xl overflow-hidden transform transition-all duration-500 hover:-translate-y-2 hover:bg-white/[0.08] hover:border-blue-500/30 hover:shadow-2xl hover:shadow-blue-500/10 cursor-pointer">
+                    <div class="h-60 overflow-hidden bg-slate-800">
+                        <img src="image/Beyond.jpg" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-bold text-xl text-white mb-2 group-hover:text-blue-400 transition">Beyond Branding</h3>
+                        <span class="text-[10px] font-black uppercase tracking-widest text-blue-500">Graphic Asset</span>
+                    </div>
+                </div>
+                <div class="project-card group bg-white/5 border border-white/5 rounded-3xl overflow-hidden transform transition-all duration-500 hover:-translate-y-2 hover:bg-white/[0.08] hover:border-blue-500/30 hover:shadow-2xl hover:shadow-blue-500/10 cursor-pointer">
+                    <div class="h-60 overflow-hidden bg-slate-800">
+                        <img src="image/zerocomplaint.jpg" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-bold text-xl text-white mb-2 group-hover:text-blue-400 transition">Zero Complaint</h3>
+                        <span class="text-[10px] font-black uppercase tracking-widest text-blue-500">Graphic Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak" class="py-32 bg-[#020617] px-6">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-black text-white mb-4">Kontak Saya</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-5 gap-8 items-start">
+                <div class="md:col-span-3">
+                    <form action="https://formsubmit.co/daffa45011@gmail.com" method="POST" class="space-y-4">
+                        <input type="hidden" name="_subject" value="Pesan Baru dari Portfolio!">
+                        <input type="text" name="name" placeholder="Nama Anda" class="w-full px-6 py-4 bg-white/5 border border-white/10 rounded-2xl outline-none focus:border-blue-500 text-white transition" required>
+                        <input type="email" name="email" placeholder="Email Anda" class="w-full px-6 py-4 bg-white/5 border border-white/10 rounded-2xl outline-none focus:border-blue-500 text-white transition" required>
+                        <textarea name="message" rows="4" placeholder="Pesan Anda" class="w-full px-6 py-4 bg-white/5 border border-white/10 rounded-2xl outline-none focus:border-blue-500 text-white transition" required></textarea>
+                        <button type="submit" class="w-full bg-white text-black py-4 rounded-2xl font-black uppercase text-xs tracking-widest hover:bg-blue-600 hover:text-white transition shadow-xl shadow-white/5">
+                            Kirim Email Sekarang
+                        </button>
+                    </form>
+                </div>
+
+                <div class="md:col-span-2 space-y-6">
+                    <div class="p-8 bg-blue-600 rounded-3xl text-white shadow-2xl shadow-blue-600/20">
+                        <h4 class="font-bold mb-4 text-xl">Respon Cepat</h4>
+                        <p class="text-sm text-blue-100 mb-6">Hubungi saya langsung melalui WhatsApp untuk diskusi mendesak.</p>
+                        <a href="https://wa.me/6285720482079" target="_blank" class="inline-flex items-center gap-2 bg-white text-blue-600 px-6 py-3 rounded-xl font-bold text-sm hover:bg-slate-100 transition shadow-lg">
+                            <i class="fab fa-whatsapp text-lg"></i> Chat Sekarang
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-white/5 text-center bg-[#020617]">
+        <p class="text-slate-600 text-[10px] font-bold uppercase tracking-widest">&copy; 2026 Ahmad Daffa' Dhaifullah. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
